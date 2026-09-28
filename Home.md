@@ -2,7 +2,7 @@ Welcome to the CS351-Project1-BayKicks wiki!
 # Bay Kicks - CS351 Project 1
 
 ## Deployed Website
-Website URL: **[Google Cloud URL will be added after deployment]**
+Website URL: https://storage.googleapis.com/cs351-project1/assets/images/index.html 
 
 ## Project Overview
 Bay Kicks is a fictional online shoe store created as a React Single Page Application (SPA). The website allows users to browse products, view individual product information, select product options, add products to a shopping cart, and create an account.
